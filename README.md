@@ -6,6 +6,8 @@
 
 Sites are planned for one set of projects, then another one lands or an existing one grows. This app finds room in sites that are already busy, shows which running projects are affected, forecasts when the racks can go live, and compares that with waiting for new equipment.
 
+**[Open the live demo](https://site-readiness-control-tower.vercel.app)**. No sign-up: you get a private copy to experiment with.
+
 All sites, projects and dates are fictional.
 
 ![A new project checked against four sites, and why only 5 of its 16 racks fit today](docs/request.jpg)
