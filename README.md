@@ -48,7 +48,7 @@ Checks: `npm test`, `npm run typecheck`, `npm run lint`.
 
 ## Deploy
 
-Set `DATABASE_URL` to a PostgreSQL connection string, run `npm run db:migrate` once, then deploy to any Next.js host. Each visitor gets a separate copy of the sample program, deleted after 30 days.
+On Vercel, set `DATABASE_URL` to a PostgreSQL connection string and import the repository. Each deployment creates or updates the tables first. On another Next.js host, run `npm run db:migrate` before you start the app. Each visitor gets a separate copy of the sample program, deleted after 30 days.
 
 ## License
 
